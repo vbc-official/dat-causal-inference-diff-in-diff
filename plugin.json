@@ -1,0 +1,17 @@
+{
+  "name": "dat-causal-inference-diff-in-diff",
+  "displayName": "Quasi-Experimental Impact Analysis with Difference-in-Differences (Phân tích tác động nhân quả chuẩn thực nghiệm với Difference-in-Differences)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dat-causal-inference-diff-in-diff",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Quasi-Experimental Impact Analysis with Difference-in-Differences | Phân tích tác động nhân quả chuẩn thực nghiệm với Difference-in-Differences - Đánh giá tác động nhân quả của chính",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply dat-causal-inference-diff-in-diff (Phân tích tác động nhân quả chuẩn thực nghiệm với Difference-in-Differences) to my current task",
+    "Validate inputs and checklist for dat-causal-inference-diff-in-diff"
+  ]
+}
